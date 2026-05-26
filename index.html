@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nontaphat Petgorn | Portfolio</title>
+  <meta name="description" content="Personal portfolio for Nontaphat Petgorn, Computer Engineering and Artificial Intelligence student at Walailak University." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">Nontaphat.dev</a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-wrap">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#learning" class="nav-link">Learning</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">Computer Engineering and Artificial Intelligence Student</p>
+          <h1>Nontaphat Petgorn</h1>
+          <p class="hero-subtitle">Walailak University</p>
+          <p class="hero-description">
+            Computer Engineering and Artificial Intelligence student interested in AI, Web Development, and Data. Currently building practical projects to prepare for internships and future career opportunities.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <!-- เปลี่ยนเป็น GitHub link จริงภายหลัง -->
+            <a href="#" class="btn btn-accent">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="profile-frame">
+            <img
+              src="images/profile.jpg"
+              alt="Profile picture of Nontaphat Petgorn"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="profile-placeholder" aria-hidden="true">
+              <span>Profile Photo</span>
+              <small>Coming Soon</small>
+            </div>
+          </div>
+          <div class="hero-card">
+            <p class="hero-card-label">Currently focused on</p>
+            <ul>
+              <li>AI and Machine Learning</li>
+              <li>Modern Web Development</li>
+              <li>Data analysis and visualization</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="content-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Who I am</h2>
+        </div>
+        <div class="about-grid">
+          <div class="info-card">
+            <h3>Academic Background</h3>
+            <p>Studying Computer Engineering and Artificial Intelligence at Walailak University.</p>
+          </div>
+          <div class="info-card">
+            <h3>Interests</h3>
+            <p>AI, Web Development, and Data-driven problem solving.</p>
+          </div>
+          <div class="info-card">
+            <h3>Current Goal</h3>
+            <p>Creating portfolio projects to strengthen my readiness for internship and job applications.</p>
+          </div>
+          <div class="info-card">
+            <h3>Future Focus</h3>
+            <p>Turning ideas into practical products through real-world projects and continuous learning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="career-interest" class="content-section alt-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Career Interest</p>
+          <h2>Fields I am exploring</h2>
+        </div>
+        <div class="card-grid three-grid">
+          <article class="feature-card">
+            <h3>AI Engineer</h3>
+            <p>Interested in building intelligent systems, machine learning models, and AI-enabled products.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Software Developer</h3>
+            <p>Enjoy creating user-friendly web applications and solving real product challenges through code.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Data Analyst</h3>
+            <p>Interested in analyzing data, creating insights, and turning information into clear decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="content-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>What I can work with</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>AI / Data</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Machine Learning Basic</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Tools</h3>
+            <div class="tag-list">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Canva / Figma Basic</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <h3>Database</h3>
+            <div class="tag-list">
+              <span class="tag">MySQL Basic</span>
+              <span class="tag">PostgreSQL Basic</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section alt-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Current and upcoming work</h2>
+        </div>
+        <div class="card-grid projects-grid">
+          <article class="project-card">
+            <div class="status-badge in-progress">In Progress</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A one-page portfolio website to showcase my profile, skills, and learning journey.</p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="btn btn-secondary">View Code</a>
+              <a href="#" class="btn btn-primary">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="status-badge planned">Planned</div>
+            <h3>Pet Shop Landing Page</h3>
+            <p>A modern landing page concept for a pet shop business.</p>
+            <div class="tag-list">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="btn btn-secondary">View Code</a>
+              <a href="#" class="btn btn-primary">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="status-badge planned">Planned</div>
+            <h3>Dog & Cat Image Classifier</h3>
+            <p>An AI project to classify images using Python and machine learning concepts.</p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Machine Learning</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="btn btn-secondary">View Code</a>
+              <a href="#" class="btn btn-primary">Live Demo</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="status-badge planned">Planned</div>
+            <h3>Pet Shop Sales Dashboard</h3>
+            <p>A data visualization dashboard to analyze sales performance and trends.</p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Data Visualization</span>
+            </div>
+            <div class="project-actions">
+              <a href="#" class="btn btn-secondary">View Code</a>
+              <a href="#" class="btn btn-primary">Live Demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning" class="content-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Learning Journey</p>
+          <h2>Checklist</h2>
+        </div>
+        <div class="checklist-card">
+          <ul class="checklist">
+            <li><span class="check">✔</span>Create portfolio project folder</li>
+            <li><span class="check">✔</span>Start personal portfolio website</li>
+            <li><span class="check">□</span>Upload project to GitHub</li>
+            <li><span class="check">□</span>Deploy website online</li>
+            <li><span class="check">□</span>Build Pet Shop Landing Page</li>
+            <li><span class="check">□</span>Build AI Dog/Cat Classifier</li>
+            <li><span class="check">□</span>Build Data Dashboard</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="content-section alt-section">
+      <div class="container resume-block">
+        <div>
+          <p class="eyebrow">Resume</p>
+          <h2>Resume Coming Soon</h2>
+          <p>Preparing resume files for future updates, including Thai and English versions.</p>
+        </div>
+        <a href="#" class="btn btn-primary">Download Resume</a>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's connect</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Email</h3>
+            <p class="email-address">nontaphat@example.com</p>
+            <button type="button" class="copy-email btn btn-secondary">Copy Email</button>
+            <p class="copy-status" aria-live="polite"></p>
+          </div>
+          <div class="contact-card">
+            <h3>GitHub</h3>
+            <p>Explore coding projects and progress updates.</p>
+            <a href="https://github.com/" target="_blank" rel="noreferrer" class="btn btn-primary">Visit GitHub</a>
+          </div>
+          <div class="contact-card">
+            <h3>LinkedIn</h3>
+            <p>Connect for opportunities and professional updates.</p>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" class="btn btn-primary">Visit LinkedIn</a>
+          </div>
+          <div class="contact-card">
+            <h3>Location</h3>
+            <p>Thailand</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Nontaphat Petgorn. All Rights Reserved.</p>
+      <p>Computer Engineering and Artificial Intelligence Student</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
